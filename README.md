@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://sathvikkk-git.github.io/sathvikkk-git/"><img src="https://img.shields.io/badge/Portfolio-View%20my%20work-93a6ff?style=for-the-badge" alt="View my portfolio"></a>
   <a href="https://in.linkedin.com/in/sathvik-adimulam-15096b324"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
   <a href="https://sathvikkk-git.github.io/proxil-website/"><img src="https://img.shields.io/badge/PROXIL-Visit%20the%20site-2a45c4?style=for-the-badge" alt="Visit the PROXIL site"></a>
   <a href="https://sathvikkk-git.github.io/cv-learning-track/"><img src="https://img.shields.io/badge/CV%20Learning%20Track-Try%20it%20live-15181b?style=for-the-badge" alt="Open the CV Learning Track"></a>
