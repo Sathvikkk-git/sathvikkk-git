@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Sathvik Adimulam: machine learning and health-tech hardware">
+  <style>
+    .serif{font-family:Georgia,'Times New Roman',serif}
+    .mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+    .name{fill:#e9ece9;font-size:74px}
+    .name tspan{fill:#93a6ff;font-style:italic}
+    .kicker{fill:#9aa2a8;font-size:17px;letter-spacing:3px}
+    .role{fill:#c9cfd6;font-size:23px;opacity:0;animation:cycle 12s infinite}
+    .r2{animation-delay:4s}
+    .r3{animation-delay:8s}
+    @keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%,29%{opacity:1;transform:translateY(0)}33%,100%{opacity:0;transform:translateY(-8px)}}
+    .trace{fill:none;stroke:#93a6ff;stroke-width:2.5;stroke-linejoin:round;stroke-dasharray:2400;animation:draw 6s ease-in-out infinite}
+    @keyframes draw{0%{stroke-dashoffset:2400}55%,85%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+    .dot{fill:#93a6ff;animation:pulse 2s ease-in-out infinite}
+    @keyframes pulse{50%{opacity:.25}}
+    @media (prefers-reduced-motion:reduce){.role,.trace,.dot{animation:none}.role.r1{opacity:1}.trace{stroke-dasharray:none}}
+  </style>
+  <rect width="1200" height="320" rx="18" fill="#0f1214"/>
+  <circle class="dot" cx="68" cy="58" r="5"/>
+  <text class="mono kicker" x="86" y="64">OPEN TO INTERNSHIPS &amp; COLLABORATIONS</text>
+  <text class="serif name" x="60" y="152">Sathvik <tspan>Adimulam</tspan></text>
+  <text class="mono role r1" x="62" y="200">I build machine-learning systems.</text>
+  <text class="mono role r2" x="62" y="200">I prototype health-tech hardware.</text>
+  <text class="mono role r3" x="62" y="200">I teach, mentor and run events.</text>
+  <line x1="0" y1="262" x2="1200" y2="262" stroke="#262c30" stroke-dasharray="2 5"/>
+  <path class="trace" d="M0 262 L15 232 30 292 45 228 60 296 75 234 90 290 105 226 120 298 135 232 150 292 165 228 180 296 195 234 210 290 225 228 240 296 255 232 270 292 285 230 300 294 315 234 330 290 345 232 360 292 375 236 390 288 405 232 420 292 435 238 450 286 465 236 480 288 495 240 510 284 525 240 540 284 555 244 570 280 585 244 600 280 615 248 630 276 645 250 660 274 675 252 690 272 705 254 720 270 735 256 750 268 765 257 780 267 795 258 810 266 825 259 840 265 855 260 870 264 885 261 900 263 930 261.5 960 262.5 1000 262 1200 262"/>
+</svg>
