@@ -163,6 +163,7 @@ section{padding-block:clamp(3.5rem,8vw,6rem) 0}
 .mini{padding:1.25rem;border:1px solid var(--line);border-radius:10px;background:var(--surface);display:grid;gap:.6rem;align-content:start}
 .mini h4{margin:0;font-weight:600;font-size:1rem;line-height:1.35}
 .mini p{color:var(--muted);font-size:var(--s-sm)}
+.minor .mini:last-child:nth-child(3n+1){grid-column:1/-1}
 @media (max-width:860px){.minor{grid-template-columns:minmax(0,1fr)}}
 
 /* Leadership timeline */
@@ -421,6 +422,23 @@ section,header{scroll-margin-top:3.5rem}
         </div>
       </article>
 
+      <article class="proj reveal" data-kind="ml hw">
+        <div class="meta">
+          <div class="metric">96% → 38%<small>Same recordings → new motors</small></div>
+          <p class="label">Sep – Oct 2026 · KASE research</p>
+        </div>
+        <div class="body">
+          <h3>BLDC Motor Fault Classifier</h3>
+          <p>Part of my drone motor failure research at KASE. A Random Forest that tells a healthy brushless motor from three kinds of damage using only its current and speed signals, tested on a public dataset. The point of the project is how far the headline number can be trusted.</p>
+          <ul class="points">
+            <li>Turned 8 raw 50 kHz recordings into 184 windows and 26 time and frequency features. Raw files were checked against the dataset authors' published hashes.</li>
+            <li>96.4% on a standard hold-out split, but the windows share recordings with training. Holding out a whole recording drops it to 68%.</li>
+            <li>On five motors it had never seen it scored 38.5%, so I reported that result next to the 96%, not behind it.</li>
+          </ul>
+          <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Signal features</span><span class="tag">Predictive maintenance</span></div>
+        </div>
+      </article>
+
       <article class="proj reveal" data-kind="web">
         <div class="meta">
           <div class="metric">PWA<small>Mobile + web</small></div>
@@ -447,11 +465,24 @@ section,header{scroll-margin-top:3.5rem}
         <p>Flags faulty weather-sensor readings and names the probable fault type, with a live demo app. Built on modelled hourly data with injected faults.</p>
         <div class="tags"><span class="tag">Time series</span><span class="tag">Anomaly detection</span><span class="tag">FastAPI</span></div>
       </div>
-      <div class="mini reveal" data-kind="ml hw">
-        <p class="label">Research · KASE</p>
-        <h4>Drone Motor Failure Prognostics</h4>
-        <p>Feasibility study and parameter selection for predicting motor failure from telemetry and vibration data.</p>
-        <div class="tags"><span class="tag">Predictive maintenance</span><span class="tag">Sensor data</span></div>
+      <div class="mini reveal" data-kind="ml">
+        <p class="label">Speech · Prototype</p>
+        <h4>ClearSpeak</h4>
+        <p>Local tool that takes a 1 to 2 minute recording and reports speaking pace, pauses and words that may be hard to catch, using timing and recogniser confidence only, so accent is never judged. Includes a practice mode.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Whisper</span></div>
+      </div>
+      <div class="mini reveal" data-kind="web">
+        <p class="label">Teaching · Web</p>
+        <h4>Software Visualizer</h4>
+        <p>Eight hands-on labs that show how a food-delivery platform is built and how its delivery-time model reaches production. Plain HTML, CSS and JavaScript, no build step.</p>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Simulations</span></div>
+      </div>
+      <div class="mini reveal" data-kind="web">
+        <p class="label">Hackathon · In progress</p>
+        <h4>StockSense</h4>
+        <p>Location-aware inventory system built for the OODO Hackathon 2026, with a stock ledger and transactional movements between warehouses.</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">Node · Express</span><span class="tag">PostgreSQL</span></div>
+        <a class="more" href="https://github.com/sathvikkk-git/Stocksense_OODO" target="_blank" rel="noopener">View the code ↗</a>
       </div>
       <div class="mini reveal" data-kind="ml web">
         <p class="label">Teaching · Web</p>
@@ -484,7 +515,7 @@ section,header{scroll-margin-top:3.5rem}
           <ul>
             <li>Run operations for hackathons and startup pitch events, coordinating stakeholders end to end.</li>
             <li>Mentor junior cohorts through early-stage startup decisions, from technical problems to market entry.</li>
-            <li>Lead applied ML research on drone motor failure prognostics.</li>
+            <li>Research drone motor failure prediction, including a fault classifier tested on a public dataset.</li>
           </ul>
         </div>
       </div>
