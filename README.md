@@ -6,7 +6,6 @@
   <a href="https://sathvikkk-git.github.io/sathvikkk-git/"><img src="https://img.shields.io/badge/Portfolio-View%20my%20work-93a6ff?style=for-the-badge" alt="View my portfolio"></a>
   <a href="https://in.linkedin.com/in/sathvik-adimulam-15096b324"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
   <a href="https://sathvikkk-git.github.io/proxil-website/"><img src="https://img.shields.io/badge/PROXIL-Visit%20the%20site-2a45c4?style=for-the-badge" alt="Visit the PROXIL site"></a>
-  <a href="https://sathvikkk-git.github.io/cv-learning-track/"><img src="https://img.shields.io/badge/CV%20Learning%20Track-Try%20it%20live-15181b?style=for-the-badge" alt="Open the CV Learning Track"></a>
 </p>
 
 ## 👋 About me
@@ -30,18 +29,6 @@ B.Tech Computer Science (AI & ML) student at KG Reddy College of Engineering and
       <h3>🩻 Medical Image AI Assistant</h3>
       <p>A router network detects the scan type and hands it to a specialist model. Research project, not a medical device.</p>
       <p><code>TensorFlow</code> <code>Streamlit</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>👁️ CV Learning Track</h3>
-      <p>Interactive lessons from the maths to a cross-dataset chest X-ray experiment, running in the browser.</p>
-      <p><a href="https://sathvikkk-git.github.io/cv-learning-track/">Live site</a> · <a href="https://github.com/sathvikkk-git/cv-learning-track">Code</a></p>
-    </td>
-    <td valign="top">
-      <h3>🎟️ KASE Entry Access</h3>
-      <p>Barcode-scan attendance web app used at KASE's Anveshana program.</p>
-      <p><a href="https://github.com/sathvikkk-git/KASE-Entry-Access">Code</a></p>
     </td>
   </tr>
   <tr>
